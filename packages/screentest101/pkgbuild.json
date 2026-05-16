@@ -1,0 +1,45 @@
+{
+    "package": "screentest101",
+    "info": {
+        "title": "Screen Tester 101",
+        "author": "GGLinnk",
+        "category": "tool",
+        "version": "1.3.0",
+        "url": "https://github.com/GGLinnk/nx-screentest101",
+        "license": "MIT",
+        "description": "Display, touchscreen and controller tester for the Switch",
+        "details": "Screen Tester 101 is a homebrew display, touchscreen and controller tester for checking a Nintendo Switch when buying, repairing or QA-checking a console. Display Test cycles eleven full-screen patterns covering dead and stuck pixels, backlight bleed, colour banding, geometry, sub-pixels, contrast, image retention and flicker. Touchscreen Test provides 16-finger multitouch with report-rate and jitter measurement, a dead-zone paint canvas and a 16x9 grid-coverage map. Gesture Test recognises tap, press, pan, swipe, pinch and rotate. Controls Test checks every button (including Capture and the volume buttons), analog-stick drift, the motion sensor and HD rumble. A System Info screen reports firmware, battery, temperature and operation mode. It renders entirely in software through the libnx framebuffer, so it needs no RomFS or external assets."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "banner.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen-0.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen-1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen-2.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen-3.png"
+        },
+        {
+            "url": "https://github.com/GGLinnk/nx-screentest101/releases/download/v1.3.0/screentest101.nro",
+            "type": "update",
+            "dest": "/switch/screentest101/screentest101.nro"
+        }
+    ],
+    "changelog": "v1.3.0\\n- Controls test: buttons, analog-stick drift, motion sensor, HD rumble\\n- System Info screen: firmware, battery, temperature, operation mode\\n- Four new display patterns and a solid-colour auto-cycle\\n- Touchscreen test: jitter readout and grid-coverage view"
+}
